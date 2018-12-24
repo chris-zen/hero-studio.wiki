@@ -12,11 +12,13 @@ Nowadays UI development is strongly developed around web technologies. [Electron
 
 # State of the art
 
-There is an existing case that proves that it is possible to use Electron for Music composition.
+There is an existing case ~~that proves that it is possible~~ to use Electron for Music composition.
 
 [AudioNodes](https://audionodes.com/)
 
 There is no much information about how it is implemented, but they say something [in their Credits page](https://audionodes.com/credits/). According to that they would be using things such as React and MaterialUI.
+
+Update: After running it locally I realised how many problems does it have. A lot of audio overruns, and the UI is not very smooth. Worth looking at the blog linked in the Performance section.
 
 # Performance
 
