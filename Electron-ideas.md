@@ -37,7 +37,7 @@ The idea would be to launch a subprocess with the rust core from Electron, and h
 
 ## Linked as a native library in NodeJS
 
-There is a project to build Rust bindings to NodeJS called [Neon](https://github.com/neon-bindings/neon).
+There is a project to build Rust bindings to NodeJS called [Neon](https://neon-bindings.com/).
 
 Example project: https://github.com/ubnt-intrepid/neon-electron
 
@@ -46,3 +46,17 @@ The building/linking complexity would increase, but the communication between th
 ## Compiled into WASM
 
 The rust code could be compiled into wasm and be used fromElectron as if it was any other JavaScript module (assuming that NodeJS already support wasm). The implication is that now the Audio and MIDI logic would live in the Web side, so there would be no support for VST or AU plug-ins.
+
+# UI libraries
+
+- [React](https://reactjs.org/): It can generate SVG or canvas for parts that require custom drawing (leds, meters, arrange, clips, ...)
+- [Inferno](https://infernojs.org/): They claim to be compatible with JSX but faster.
+- Vue.js: Not sure if this is going to be faster than React.
+- [PixiJS](http://www.pixijs.com): Focused on game development. High performance?
+- [two.js](https://two.js.org/): 2D drawing API for svg, canvas, and webgl. Scene graph based.
+- [Nexus UI](https://nexus-js.github.io/ui/): Audio interfaces.
+- [MUI Elements](http://hoch.github.io/WAAX/waax/examples/mui/): Widgets for sound and music.
+- [web-audio-controls](https://github.com/g200kg/webaudio-controls)
+- [WebSynthUI](https://github.com/irritant/WebSynthUI)
+- [interact.js](http://interactjs.io/): JavaScript drag and drop, resizing, and multi-touch gestures for modern browsers.
+- ...
