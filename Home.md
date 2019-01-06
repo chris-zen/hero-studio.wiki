@@ -14,3 +14,10 @@ Welcome to the hero-studio wiki!
 - [CoreMIDI](https://github.com/chris-zen/coremidi)
 - [ALSA](https://alsa-project.org/alsa-doc/alsa-lib/seq.html)
 - [PortMidi](https://github.com/musitdev/portmidi-rs)
+
+## TODO
+
+- Use interval trees:
+  - http://www.davismol.net/2016/02/07/data-structures-augmented-interval-tree-to-search-for-interval-overlapping/
+  - https://github.com/main--/rust-intervaltree/blob/master/src/lib.rs
+  - https://github.com/theban/interval-tree
