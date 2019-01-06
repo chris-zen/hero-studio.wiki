@@ -4,6 +4,7 @@ Welcome to the hero-studio wiki!
 
 - [Electron ideas](electron-ideas)
 - [UI Design ideas](ui-design-ideas)
+- [Interesting blog about UI libs](https://blog.johnnovak.net//2016/05/29/cross-platform-gui-trainwreck-2016-edition/)
 
 ## Workflow model
 
