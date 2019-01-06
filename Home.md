@@ -7,7 +7,7 @@ Welcome to the hero-studio wiki!
 
 ## Workflow model
 
-- [State of the art](workflow-state-of-the-art)
+- [State of the art](state-of-the-art)
 
 ## MIDI backends
 
