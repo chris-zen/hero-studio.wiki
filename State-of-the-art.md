@@ -6,3 +6,4 @@
 - [Odesi](https://odesi.mixedinkey.com/)
 - [Propellerheads Reason](https://www.propellerheads.com/en/reason)
 - [B-Step Sequencer](http://b-step.monoplugs.com/)
+- [Renoise](https://www.renoise.com/)
