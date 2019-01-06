@@ -10,11 +10,17 @@ Welcome to the hero-studio wiki!
 
 - [State of the art](state-of-the-art)
 
-## MIDI backends
+## MIDI
+### Backends
 
 - [CoreMIDI](https://github.com/chris-zen/coremidi)
 - [ALSA](https://alsa-project.org/alsa-doc/alsa-lib/seq.html)
 - [PortMidi](https://github.com/musitdev/portmidi-rs)
+
+### Theory
+
+- [Reason: Numeric Timing Data in the Sequencer](http://www.indiana.edu/~emusic/361/rsn-timing.htm)
+- [Summary of MIDI Messages](https://www.midi.org/specifications-old/item/table-1-summary-of-midi-message)
 
 ## TODO
 
