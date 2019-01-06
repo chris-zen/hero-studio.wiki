@@ -5,3 +5,4 @@
 - [Captain Plugins](https://mixedinkey.com/captain-plugins/)
 - [Odesi](https://odesi.mixedinkey.com/)
 - [Propellerheads Reason](https://www.propellerheads.com/en/reason)
+- [B-Step Sequencer](http://b-step.monoplugs.com/)
