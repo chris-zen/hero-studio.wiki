@@ -21,6 +21,7 @@ Welcome to the hero-studio wiki!
 
 - [Reason: Numeric Timing Data in the Sequencer](http://www.indiana.edu/~emusic/361/rsn-timing.htm)
 - [Summary of MIDI Messages](https://www.midi.org/specifications-old/item/table-1-summary-of-midi-message)
+- [WebMIDI scheduling](https://www.html5rocks.com/en/tutorials/audio/scheduling/)
 
 ## TODO
 
