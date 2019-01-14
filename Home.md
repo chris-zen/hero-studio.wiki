@@ -6,6 +6,23 @@ Welcome to the hero-studio wiki!
 - [UI Design ideas](ui-design-ideas)
 - [Interesting blog about UI libs](https://blog.johnnovak.net//2016/05/29/cross-platform-gui-trainwreck-2016-edition/)
 
+## Real-time multi-threading processing
+
+Interesting videos about real-time audio processing with lock-free data structures and no allocations:
+- [CppCon 2015: Timur Doumler “C++ in the Audio Industry”](https://www.youtube.com/watch?v=boPEO2auJj4)
+- [C++ in the Audio Industry, Episode II: Floating Atomics, Timur Doumler, JUCE Summit 2015](https://www.youtube.com/watch?v=2vmXy7znEzs)
+- [Rust Bay Area Meetup - November 13, 2018](https://www.youtube.com/watch?time_continue=3150&v=-F7whGjquHI)
+
+Concurrent programming:
+- https://github.com/crossbeam-rs/crossbeam
+
+Immutable data structures:
+- https://github.com/bodil/im-rs
+- https://github.com/orium/rpds
+
+Lock-free data structures:
+- ...
+
 ## Workflow model
 
 - [State of the art](state-of-the-art)
