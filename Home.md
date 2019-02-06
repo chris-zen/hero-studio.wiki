@@ -24,6 +24,11 @@ Immutable data structures:
 Lock-free data structures:
 - ...
 
+Realtime threads
+- [audio_thread_priority](https://github.com/padenot/audio_thread_priority)
+- [JackMachThread](https://github.com/jackaudio/jack2/blob/master/macosx/JackMachThread.mm)
+- [JackMMCSS](https://github.com/jackaudio/jack2/blob/master/windows/JackMMCSS.cpp)
+
 ## Workflow model
 
 - [State of the art](state-of-the-art)
