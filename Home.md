@@ -19,8 +19,9 @@ Concurrent programming:
 
 Lock-free data structures:
 - [Lock-free Rust: Crossbeam in 2019](https://stjepang.github.io/2019/01/29/lock-free-rust-crossbeam-in-2019.html)
-- [crossbeam spsc queue](https://github.com/crossbeam-rs/crossbeam/pull/338)
-- [crossbeam ringbuffer](https://paper.dropbox.com/doc/crossbeamqueuering_buffer--AdGCjfg_6Dj23xcbgRm0CVLtAg-ubfhM7exqCZgymd9ieSGg)
+- [crossbeam spsc queue PR](https://github.com/crossbeam-rs/crossbeam/pull/338)
+- [crossbeam ringbuffer design](https://paper.dropbox.com/doc/crossbeamqueuering_buffer--AdGCjfg_6Dj23xcbgRm0CVLtAg-ubfhM7exqCZgymd9ieSGg)
+- [crossbeam-circbuf PR](https://github.com/crossbeam-rs/crossbeam/pull/277)
 
 Immutable data structures:
 - https://github.com/bodil/im-rs
