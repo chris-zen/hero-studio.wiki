@@ -3,9 +3,9 @@ Welcome to the hero-studio wiki!
 ## UI development
 
 - [Electron ideas](electron-ideas)
+- [Native UIs](native-uis)
 - [UI Design ideas](ui-design-ideas)
 - [Interesting blog about UI libs](https://blog.johnnovak.net//2016/05/29/cross-platform-gui-trainwreck-2016-edition/)
-- [Native UIs](native-uis)
 
 ## Real-time multi-threading processing
 
@@ -17,12 +17,17 @@ Interesting videos about real-time audio processing with lock-free data structur
 Concurrent programming:
 - https://github.com/crossbeam-rs/crossbeam
 
+Lock-free data structures:
+- [crossbeam spsc queue](https://github.com/crossbeam-rs/crossbeam/pull/338)
+- [crossbeam ringbuffer](https://paper.dropbox.com/doc/crossbeamqueuering_buffer--AdGCjfg_6Dj23xcbgRm0CVLtAg-ubfhM7exqCZgymd9ieSGg)
+
 Immutable data structures:
 - https://github.com/bodil/im-rs
 - https://github.com/orium/rpds
 
-Lock-free data structures:
-- ...
+Memory pools:
+- https://github.com/BurntSushi/mempool
+- https://github.com/carllerche/slab
 
 Realtime threads
 - [audio_thread_priority](https://github.com/padenot/audio_thread_priority)
@@ -40,15 +45,15 @@ Realtime threads
 - [ALSA](https://alsa-project.org/alsa-doc/alsa-lib/seq.html)
 - [PortMidi](https://github.com/musitdev/portmidi-rs)
 
-### Theory
+### Useful information
 
 - [Reason: Numeric Timing Data in the Sequencer](http://www.indiana.edu/~emusic/361/rsn-timing.htm)
 - [Summary of MIDI Messages](https://www.midi.org/specifications-old/item/table-1-summary-of-midi-message)
 - [WebMIDI scheduling](https://www.html5rocks.com/en/tutorials/audio/scheduling/)
+- [Interview to Paul Davis (author of Ardour DAW)](https://www.admiralbumblebee.com/music/2018/02/20/Interview-with-Paul-Davis-of-Ardour-about-Ardour-6-and-more.html#question---when-going-through-the-code-i-noticed-something-called-super-clock-whats-that-it-sounds-super)
 
-## TODO
+## Interval trees
 
-- Use interval trees:
-  - http://www.davismol.net/2016/02/07/data-structures-augmented-interval-tree-to-search-for-interval-overlapping/
-  - https://github.com/main--/rust-intervaltree/blob/master/src/lib.rs
-  - https://github.com/theban/interval-tree
+- http://www.davismol.net/2016/02/07/data-structures-augmented-interval-tree-to-search-for-interval-overlapping/
+- https://github.com/main--/rust-intervaltree/blob/master/src/lib.rs
+- https://github.com/theban/interval-tree
