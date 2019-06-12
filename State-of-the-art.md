@@ -10,7 +10,7 @@
 - [B-Step Sequencer](http://b-step.monoplugs.com/)
 - [Renoise](https://www.renoise.com/)
 
-# In development projects
+## In development projects
 
 - [Helio Workstation](https://helio.fm/). A very neat app which is also open source
 - [Sunvox](http://www.warmplace.ru/soft/sunvox/). This is a tracker, but a rather unique one.
