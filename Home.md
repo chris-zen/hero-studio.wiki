@@ -49,7 +49,7 @@ Realtime threads
 
 ### Useful information
 
-- [Reason: Numeric Timing Data in the Sequencer](http://www.indiana.edu/~emusic/361/rsn-timing.htm)
+- [Reason: Numeric Timing Data in the Sequencer](https://cecm.indiana.edu/361/rsn-timing.html)
 - [Summary of MIDI Messages](https://www.midi.org/specifications-old/item/table-1-summary-of-midi-message)
 - [WebMIDI scheduling](https://www.html5rocks.com/en/tutorials/audio/scheduling/)
 - [Interview to Paul Davis (author of Ardour DAW)](https://www.admiralbumblebee.com/music/2018/02/20/Interview-with-Paul-Davis-of-Ardour-about-Ardour-6-and-more.html#question---when-going-through-the-code-i-noticed-something-called-super-clock-whats-that-it-sounds-super)
