@@ -18,6 +18,7 @@ Concurrent programming:
 - https://github.com/crossbeam-rs/crossbeam
 
 Lock-free data structures:
+- [rignbuf](https://crates.io/crates/ringbuf) crate (no-std)
 - [Lock-free Rust: Crossbeam in 2019](https://stjepang.github.io/2019/01/29/lock-free-rust-crossbeam-in-2019.html)
 - [crossbeam spsc queue PR](https://github.com/crossbeam-rs/crossbeam/pull/338)
 - [crossbeam ringbuffer design](https://paper.dropbox.com/doc/crossbeamqueuering_buffer--AdGCjfg_6Dj23xcbgRm0CVLtAg-ubfhM7exqCZgymd9ieSGg)
@@ -35,6 +36,17 @@ Realtime threads
 - [audio_thread_priority](https://github.com/padenot/audio_thread_priority)
 - [JackMachThread](https://github.com/jackaudio/jack2/blob/master/macosx/JackMachThread.mm)
 - [JackMMCSS](https://github.com/jackaudio/jack2/blob/master/windows/JackMMCSS.cpp)
+
+Measuring time within the real-time thread:
+- JUCE and Tracktion seem not to care about calling the OS in the real-time context:
+  - [juce_linux_SystemStats](https://github.com/juce-framework/JUCE/blob/master/modules/juce_core/native/juce_linux_SystemStats.cpp#L189)
+  - [juce_AudioProcessLoadMeasurer](https://github.com/juce-framework/JUCE/blob/master/modules/juce_audio_basics/buffers/juce_AudioProcessLoadMeasurer.h#L32)
+  - [tracktion_CpuMeasurement](https://github.com/Tracktion/tracktion_engine/blob/master/modules/tracktion_engine/utilities/tracktion_CpuMeasurement.h#L14)
+- There are two alternatives I can think of:
+  - Counting CPU cycles
+    - `rdtsc` in x86 (see crates [quanta](https://crates.io/crates/quanta) and [clocksource](https://crates.io/crates/clocksource))
+    - `pmccntr` in ARM (see [this C code](https://github.com/google/benchmark/blob/v1.1.0/src/cycleclock.h#L116))
+  - Measuring time in another real-time thread with a much lower latency from that of the audio callback one, where an atomic value get incremented periodically, so the audio callback can use it to measure time. For example, for CPU usage measurement, it could be 1/100th of the audio callback latency, so I would get 1% precision.
 
 ## Workflow model
 
